@@ -133,15 +133,3 @@ An interactive, production-grade decision support platform engineered to monitor
 
 ---
 
-#
-
-
-[![Kenya Public Procurement & Spending Analytics Banner](https://raw.githubusercontent.com/steph45acke-hue/KENYA_PROCUREMENT_AND_PUBLIC_SPENDING/main/docs/bunner.png)](https://github.com/steph45acke-hue/KENYA_PROCUREMENT_AND_PUBLIC_SPENDING)
-
-#### **[Kenya Public Procurement & Spending Analytics](https://github.com/steph45acke-hue/KENYA_PROCUREMENT_AND_PUBLIC_SPENDING)**
-An end-to-end data cleaning, feature engineering, non-parametric statistical auditing, and risk-scoring project analyzing Kenyan public procurement awards (KES), buyer/supplier concentration, and extreme heavy-tailed spending across reproducible pipelines.
-- **Data Cleaning, Feature Engineering & Reproducibility**: Built multi-stage cleaning, entity feature engineering (uyer_features.csv, supplier_features.csv), deterministic seed controls, and SHA-256 artifact manifests (
-eproducible_statistical_report.md).
-- **Non-Parametric Statistical Analysis & Diagnostics**: Evaluated extreme right-skew (skewness > 112) and heavy tails (excess kurtosis > 14,919) using Spearman rank correlation ($\rho$) vs. Pearson ($), Fisher-$ 95% confidence intervals, hypothesis tests (H3 & H4), and 4-panel diagnostic charts.
-- **Audit Triage & Risk Scoring**: Designed percentile-based (p75–p99) and >= KES 1B mega-award risk scoring (
-isk_scoring.ipynb) to rank high-value awards and concentrated buyer/supplier pipelines for governance review.
