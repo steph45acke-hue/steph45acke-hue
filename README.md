@@ -77,6 +77,14 @@ BEST  PROJECTS
 
 ### 🚀 Featured Data Science Project
 
+[![Kenya Public Procurement & Spending Analytics Banner](https://raw.githubusercontent.com/steph45acke-hue/KENYA_PROCUREMENT_AND_PUBLIC_SPENDING/main/docs/bunner.png)](https://github.com/steph45acke-hue/KENYA_PROCUREMENT_AND_PUBLIC_SPENDING)
+
+#### **[Kenya Public Procurement & Spending Analytics](https://github.com/steph45acke-hue/KENYA_PROCUREMENT_AND_PUBLIC_SPENDING)**
+An end-to-end statistical auditing, data analytics, and risk-scoring project analyzing Kenyan public procurement awards (`KES`), buyer/supplier concentration, and extreme heavy-tailed spending across reproducible pipelines.
+- **Data Cleaning, Feature Engineering & Reproducibility**: Built multi-stage cleaning, feature engineering (`buyer_features.csv`, `supplier_features.csv`), deterministic seed controls, and SHA-256 artifact manifests (`reproducible_statistical_report.md`).
+- **Non-Parametric Statistical Analysis & Diagnostics**: Evaluated extreme right-skew (`skewness > 112`) and heavy tails (`excess kurtosis > 14,919`) using Spearman rank correlation ($\rho$) vs. Pearson ($r$), Fisher-$z$ `95%` confidence intervals, hypothesis tests (`H3` & `H4`), and 4-panel diagnostic visuals.
+- **Audit Triage & Risk Scoring**: Designed percentile-based (`p75`–`p99`) and `>= KES 1B` mega-award risk scoring (`risk_scoring.ipynb`) to surface high-value awards and concentrated buyer/supplier pipelines for governance review.
+
 [![Kenya Household Electric Power Telemetry Banner](https://raw.githubusercontent.com/steph45acke-hue/KENYA_HOUSEHOLD_ELECTRIC_POWER_CONSUMPTION/main/bunner.png)](https://github.com/steph45acke-hue/KENYA_HOUSEHOLD_ELECTRIC_POWER_CONSUMPTION)
 
 #### **[Kenya Household Electric Power Telemetry](https://github.com/steph45acke-hue/KENYA_HOUSEHOLD_ELECTRIC_POWER_CONSUMPTION)**
@@ -103,29 +111,6 @@ An interactive, production-grade decision support platform engineered to monitor
 - **Econometric Forecasting & Interactive Frontend:** Deployed via an executive Streamlit web application featuring 6-month predictive pricing models, 95% uncertainty confidence intervals, and dynamic agricultural market intelligence dashboards.
 
 
-[![M-Pesa Customer Churn Prediction Engine Banner](https://raw.githubusercontent.com/steph45acke-hue/FINANCIAL_INCLUSION_AND_MOBILE_MONEY-MPESA-_CHURN_PREDICTOR/main/project_banner.png)](https://github.com/steph45acke-hue/FINANCIAL_INCLUSION_AND_MOBILE_MONEY-MPESA-_CHURN_PREDICTOR)
-
-#### **[M-Pesa Customer Churn Prediction Engine](https://github.com/steph45acke-hue/FINANCIAL_INCLUSION_AND_MOBILE_MONEY-MPESA-_CHURN_PREDICTOR)**
-An enterprise-grade, end-to-end Kenyan fintech data platform engineered to model, predict, and mitigate mobile money customer defection through behavioral analytics and automated risk scoring.
-* **Database Engineering & SQL:** Built on a normalized MySQL relational database architecture using MySQL Workbench, featuring complex multi-table `JOIN` queries and data pipelines for secure extraction.
-* **Advanced Analytics & ML:** Powered by Python, Pandas, NumPy, and Scikit-Learn, featuring a high-performance Logistic Regression classification model (achieving >99% AUC) and feature importance analysis.
-* **Interactive Frontend:** Deployed via an executive Streamlit web utility featuring real-time risk scoring, custom profile input sliders, and dynamic financial retention recommendations.
-
-[![Kilele Retail Analytics Engine Banner](https://raw.githubusercontent.com/steph45acke-hue/KILELE_RETAILS_ANALYTICS_ENGINE/main/kilele_banner.png)](https://github.com/steph45acke-hue/KILELE_RETAILS_ANALYTICS_ENGINE)
-
-#### **[Kilele Retail Analytics Engine](https://github.com/steph45acke-hue/KILELE_RETAILS_ANALYTICS_ENGINE)**
-An enterprise-grade, end-to-end retail data platform engineered to solve multi-branch inventory and revenue tracking challenges through a fully integrated data pipeline.
-* **Database Engineering & SQL:** Built on a normalized MySQL relational architecture leveraging advanced window functions (`ROW_NUMBER()`, `LEAD()`) and complex multi-table joins to guarantee absolute data integrity.
-* **Advanced Analytics & ML:** Powered by Python, Pandas, and NumPy for automated ingestion pipelines, featuring K-Means clustering for branch segmentation and linear regression for sales velocity forecasting.
-* **Interactive Frontend:** Deployed via an executive Streamlit web application utilizing dark-themed Plotly charts, sidebar branch filters, and category-partitioned product leaderboards.
-
-[![Nairobi Real Estate Valuation Platform Banner](https://raw.githubusercontent.com/steph45acke-hue/NAIROBI_RENTAL_YIELD_AND_RENTAL_VALUATION_ENGINE/main/banner.png)](https://github.com/steph45acke-hue/NAIROBI_RENTAL_YIELD_AND_RENTAL_VALUATION_ENGINE)
-
-#### **[Nairobi Real Estate Valuation & Rental Yield Analytics Platform](https://github.com/steph45acke-hue/NAIROBI_RENTAL_YIELD_AND_RENTAL_VALUATION_ENGINE)**
-An enterprise-grade data science and analytics platform engineered to model, store, statistically evaluate, and predict urban property valuations and rental yields across Nairobi's prime micro-locations.
-* **Data Foundation & Storage:** Utilizes a custom **Python** scraper pipeline to generate structured datasets, migrated into a normalized Third Normal Form (**3NF**) relational database hosted on **MySQL** via SQLAlchemy.
-* **Econometrics & Machine Learning:** Implements rigorous Ordinary Least Squares (**OLS**) econometric diagnostics via `statsmodels` alongside predictive **Random Forest** machine learning models interpreted through **SHAP** explainability.
-* **Interactive Frontend:** Powered by an interactive **Streamlit** and **Plotly** web dashboard delivering real-time market KPIs, size-to-price distributions, and sub-county valuation analytics.
 
 ---
 
