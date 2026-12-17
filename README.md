@@ -77,7 +77,7 @@ BEST  PROJECTS
 
 ### 🚀 Featured Data Science Project
 
-[![Kenya Public Procurement & Spending Analytics Banner](https://raw.githubusercontent.com/steph45acke-hue/KENYA_PROCUREMENT_AND_PUBLIC_SPENDING/main/stephen.png)](https://github.com/steph45acke-hue/KENYA_PROCUREMENT_AND_PUBLIC_SPENDING)
+[![Kenya Public Procurement & Spending Analytics Banner](https://raw.githubusercontent.com/steph45acke-hue/KENYA_PROCUREMENT_AND_PUBLIC_SPENDING_ANALYTICS/main/stephen.png)](https://github.com/steph45acke-hue/KENYA_PROCUREMENT_AND_PUBLIC_SPENDING_ANALYTICS)
 
 #### **[Kenya Public Procurement & Spending Analytics](https://github.com/steph45acke-hue/KENYA_PROCUREMENT_AND_PUBLIC_SPENDING)**
 An end-to-end data cleaning, feature engineering, non-parametric statistical auditing, and risk-scoring project analyzing Kenyan public procurement awards (`KES`), buyer/supplier concentration, and extreme heavy-tailed spending across reproducible pipelines.
